@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: software
+message: "If you use brandkit in research, benchmarks, or production documentation, please cite it as below."
+title: "brandkit"
+abstract: "Yet another brand assets generator"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/brandkit"
+url: "https://github.com/fabriziosalmi/brandkit"
+license: "MIT"
+version: "1.1.5"
+date-released: "2026-10-08"
+keywords:
+  - "brand-assets"
+  - "branding"
+  - "brandkit"
+  - "brandkit-manager"
+  - "generate-images"
+  - "image-analysis"
+  - "image-manipulation"
+  - "image-processing"
+  - "assets-mobile"
+  - "favicon"
+  - "favicon-generator"
+  - "python"
+  - "open-source"
